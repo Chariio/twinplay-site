@@ -550,3 +550,56 @@ h3 { font-size: 1.25rem; font-weight: 650; }
   html { scroll-behavior: auto; }
   .hero-shots figure:nth-child(2) { transform: none; }
 }
+
+/* What’s new cards (1.6) and more features */
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.news-card {
+  background: var(--card);
+  border: 1px solid var(--card-border);
+  border-radius: 20px;
+  padding: 24px;
+}
+.news-card h3 { font-size: 1.15rem; }
+.news-card p { color: var(--muted); margin: 8px 0 0; font-size: 15px; }
+
+/* “New in 1.6” tag on system chips */
+.chip-new {
+  gap: 8px;
+  border-color: rgba(255, 90, 168, 0.45);
+}
+.chip .tag {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 3px 8px;
+  border-radius: 999px;
+  color: #fff;
+  background: linear-gradient(135deg, var(--pink), #9b5cff);
+}
+
+/* Screenshots rail */
+.shots-rail { grid-auto-columns: minmax(220px, 280px); align-items: start; }
+.shots-rail figure { display: flex; flex-direction: column; align-items: center; }
+.shots-rail img { width: auto; max-width: 100%; height: 520px; object-fit: contain; }
+@media (max-width: 600px) {
+  .shots-rail img { height: 400px; }
+}
+.shots-rail figcaption { padding-top: 8px; }
+.shots-rail .sys {
+  display: block;
+  font-size: 12px;
+  color: var(--faint);
+  margin-top: 2px;
+}
+
+@media (max-width: 900px) {
+  .news-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+  .news-grid { grid-template-columns: 1fr; }
+}
