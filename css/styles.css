@@ -603,3 +603,28 @@ h3 { font-size: 1.25rem; font-weight: 650; }
 @media (max-width: 600px) {
   .news-grid { grid-template-columns: 1fr; }
 }
+
+/* Library gallery (Charlie’s screenshots) */
+.lib-label { margin-bottom: 4px; }
+.lib-label h3 { font-size: 1.2rem; }
+.rail.lib-rail { padding-top: 12px; }
+.lib-land { grid-auto-columns: minmax(260px, 520px); }
+.lib-portrait { grid-auto-columns: minmax(200px, 300px); }
+.lib-rail img { width: 100%; height: auto; border-radius: 16px; }
+.lib-rail .sys { display: block; font-size: 12px; color: var(--faint); margin-top: 2px; }
+.shot-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+.shot-grid figure { margin: 0; text-align: center; }
+.shot-grid img {
+  width: 100%; height: auto;
+  border-radius: 16px;
+  border: 1px solid var(--card-border);
+}
+.shot-grid figcaption { margin-top: 8px; font-size: 13px; color: var(--faint); }
+@media (max-width: 600px) {
+  .shot-grid { grid-template-columns: 1fr; }
+}
