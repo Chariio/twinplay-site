@@ -194,7 +194,9 @@ h3 { font-size: 1.25rem; font-weight: 650; }
 /* Gameplay strip */
 .play-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
+  max-width: 900px;
+  margin-inline: auto;
   gap: 18px;
 }
 .play-card { margin: 0; }
